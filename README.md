@@ -138,6 +138,7 @@ This project demonstrates how SQL can be used to design a relational database an
 ## Author
 
 **Onkar Kolapkar**
+
 Aspiring Data Analyst
 
 ---
